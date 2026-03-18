@@ -1,0 +1,208 @@
+print("hello world")
+
+my_list = [1,2,3, "hello"]
+print(my_list)
+
+my_tuple = (2, "hello",3)
+print(my_tuple)
+
+my_tuple = (1,2,3)
+my_tuple = (2,"hello",3)
+my_tuple = (5)
+print(my_tuple)
+
+
+a= (1,2)
+b= (10,30)
+
+print(a + b)
+
+print(a*4)
+
+a = ("it's a rainy day \nyou are a bad man ")
+print(a)
+
+a = ("it's a rainy day \tyou are a bad man ")
+print(a)
+
+a="1"
+b="3"
+print(a+b)
+
+
+a = ("it's a rainy day  you are a bad man ")
+print(a[-11])
+
+a = ("it's a rainy day  you are a bad man ")
+print(a[6:-11])
+
+a = ("IT'S A RAINY DAY  YOU ARE A BAD MAN  ")
+print(a.lower())
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.upper())
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.capitalize())
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.title())
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.strip()) 
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.replace('ba','goo')) 
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.find('r')) 
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.find('h')) 
+
+a = ("it's a rainy day  you are a bad man ")
+print(a.count('a')) 
+
+import time 
+timestamp =time.strftime('%H:%M:%S')
+print(timestamp)
+timestamp = int(time.strftime('%H'))
+print(timestamp)
+timestamp = int(time.strftime('%M'))
+print(timestamp)
+timestamp = int(time.strftime('%S'))
+print(timestamp)
+
+#if statement 
+x = 10
+if x > 5:
+    print("x is greater than 5")
+    
+#if else statement 
+age = 16
+if age >= 18:
+    print("You can vote")
+else:
+    print("You cannot vote")
+    
+#if-elif-else Statement
+marks = 46
+if marks >= 90:
+    print("Grade: A+")
+elif marks >= 75:
+    print("Grade: A")
+elif marks >= 60:
+    print("Grade: B")
+#if gf_hai_ya_nhi == "yes":
+  # print("Launda jawan ho gya")
+#elif gf_hai_ya_nhi == "no":
+  #  print("Ye nhi to koi or sahi")
+#else:
+  #  print("Har sundar ladki se pyaar ho jata h")
+     
+#nested if
+num = -12
+if num > 0:
+    if num % 2 == 0:
+        print("Positive Even Number")
+    else:
+          print("Postive Odd Number")
+  
+    
+#Short-hand if
+x = 20
+if x > 10: print("x is greater than 10")
+
+#short-hand if-else
+a,b = 10, 20
+print("a is greater") if a > b else print("b is greater")
+    
+Calculator
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+operation = input("choose operation (+, -, *, /): ")
+
+if operation == '+':
+    print("result:", num1 + num2)
+elif operation == '-':
+    print("result:", num1 - num2)
+elif operation == '*':
+    print("result:", num1 * num2)
+elif operation == '/':
+    if num2 != 0:
+        print("result:", num1 / num2)
+    else:
+        print("error: division by zero!")
+else:
+    print("Invalid operation")
+    
+#weather suggestion
+weather = input("enter the weathetr (sunny, rainy, cold): ").lower()
+if weather == "sunny":
+    print("Wear sunglasses")
+elif weather == "rainy":
+    print("take an umbrella")
+elif weather == "cold":
+    print("wear a jacket")
+else:
+    print("I don't know that weather type.")
+
+traffic light 
+light = input("Enter traffic light color (red, yellow, green): "). lower()
+if light == "red":
+    print("stop")
+elif light == "yellow":
+    print("wait")
+elif light == "green":
+    print("go")
+
+for loop
+for i in range(5):
+    print("Hello", i)
+while loop
+count = 1
+while count <= 5:
+    print("Hello", count)
+    count += 1
+
+Loop control
+for i in range(1,6):
+    if i == 3:
+        continue
+    if i == 5:
+        break
+    print(i)
+
+Nested loops
+for i in range(2):
+    for j in range(3):
+          print("i =", i, "j =", j)
+
+fruits = ["apple", "banana", "cherry"]
+for f in fruits:
+    print(f) 
+
+for i in range(1,11):
+    print(i)
+
+num = 10
+
+while num >= 1:
+    print(num)
+    num -= 1
+
+for i in range(1, 11):
+    print("5 x", i, "=", 5 * i)
+
+num = 1
+
+while num <= 20:
+    if num % 2 == 0:
+        print(num)
+    num += 1
+
+rows = 10
+for i in range(1, rows+1):
+    for j in range(i):
+        print("*", end=" ")
+    print()
